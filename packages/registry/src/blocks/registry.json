@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "items": [
+    {
+      "name": "ai-composer-01",
+      "type": "registry:block",
+      "title": "Breathe AI Prompt Composer",
+      "description": "Airy Base UI prompt composer with auto-resize input, model pill selector, attachment trigger, and streaming state.",
+      "dependencies": ["@base-ui/react", "lucide-react"],
+      "files": [
+        {
+          "path": "ai-composer-01/ai-composer.tsx",
+          "type": "registry:component",
+          "target": "components/breatheui/ai-composer.tsx"
+        },
+        {
+          "path": "ai-composer-01/use-auto-resize.ts",
+          "type": "registry:hook",
+          "target": "hooks/use-auto-resize.ts"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "breatheui",
+  "homepage": "http://localhost:3000",
+  "include": [
+    "src/themes/registry.json",
+    "src/ui/registry.json",
+    "src/hooks/registry.json",
+    "src/ai/registry.json",
+    "src/blocks/registry.json"
+  ]
+}

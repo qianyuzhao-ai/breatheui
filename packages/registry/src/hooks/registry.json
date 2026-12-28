@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "items": [
+    {
+      "name": "use-auto-resize",
+      "type": "registry:hook",
+      "title": "useAutoResizeTextarea",
+      "description": "Zero-jitter textarea auto-resize hook with configurable max height.",
+      "files": [
+        {
+          "path": "use-auto-resize.ts",
+          "type": "registry:hook"
+        }
+      ]
+    }
+  ]
+}

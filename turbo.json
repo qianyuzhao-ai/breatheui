@@ -1,0 +1,24 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "tasks": {
+    "registry:validate": {
+      "cache": false
+    },
+    "registry:build": {
+      "inputs": ["registry.json", "src/**"],
+      "outputs": ["../../apps/www/public/r/**"]
+    },
+    "build": {
+      "dependsOn": ["^build", "@breatheui/registry#registry:build"],
+      "outputs": [".next/**", "!.next/cache/**"]
+    },
+    "dev": {
+      "dependsOn": ["@breatheui/registry#registry:build"],
+      "cache": false,
+      "persistent": true
+    },
+    "typecheck": {
+      "dependsOn": ["@breatheui/registry#registry:build"]
+    }
+  }
+}

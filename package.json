@@ -1,0 +1,27 @@
+{
+  "name": "breatheui",
+  "version": "0.1.0",
+  "private": true,
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^10.0.0",
+      "onFail": "ignore"
+    }
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "registry:validate": "pnpm --filter @breatheui/registry registry:validate",
+    "registry:build": "pnpm --filter @breatheui/registry registry:build"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.0",
+    "typescript": "^5.8.2"
+  }
+}

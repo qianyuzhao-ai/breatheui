@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build & Next.js
+.next/
+out/
+dist/
+build/
+.turbo/
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# Generated static registry JSONs (built automatically via turbo)
+apps/www/public/r/
+
+# Environment variables
+.env
+.env*.local
+
+# Local planning & internal docs
+docs/
+
+# macOS & IDE
+.DS_Store
+.idea/
+.vscode/
+*.pem

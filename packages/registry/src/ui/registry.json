@@ -1,0 +1,18 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "items": [
+    {
+      "name": "breathing-surface",
+      "type": "registry:ui",
+      "title": "Breathing Surface",
+      "description": "Airy container primitive with calibrated padding, hairlines, and soft ambient elevation.",
+      "dependencies": ["class-variance-authority"],
+      "files": [
+        {
+          "path": "breathing-surface.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ]
+}

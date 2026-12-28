@@ -1,0 +1,18 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "items": [
+    {
+      "name": "ai-types",
+      "type": "registry:lib",
+      "title": "BreatheUI AI Interaction Contracts",
+      "description": "Protocol-agnostic TypeScript interfaces for AI streaming states, reasoning traces, tool calls, HITL approvals, multimodal context, artifacts, diffs, and voice interactions.",
+      "files": [
+        {
+          "path": "types.ts",
+          "type": "registry:lib",
+          "target": "lib/ai-types.ts"
+        }
+      ]
+    }
+  ]
+}
